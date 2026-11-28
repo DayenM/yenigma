@@ -8,6 +8,7 @@
 
 <br>
 
+<a href="https://yenigma.vercel.app"><img src="https://img.shields.io/badge/website-yenigma.vercel.app-0b0b0c?style=flat-square&labelColor=0b0b0c&color=7a1322" alt="Website: yenigma.vercel.app"></a>
 <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0b0b0c?style=flat-square&labelColor=0b0b0c&color=1a1820" alt="Platform: Windows 10 / 11">
 <img src="https://img.shields.io/badge/core-Rust-0b0b0c?style=flat-square&labelColor=0b0b0c&color=7a1322" alt="Core: Rust">
 <img src="https://img.shields.io/badge/shell-Tauri%202-0b0b0c?style=flat-square&labelColor=0b0b0c&color=7a1322" alt="Shell: Tauri 2">
@@ -16,7 +17,7 @@
 
 <br><br>
 
-[Download](#download) &nbsp;&nbsp; [Features](#features) &nbsp;&nbsp; [Lyrics Stage](#the-lyrics-stage) &nbsp;&nbsp; [Shortcuts](#shortcuts) &nbsp;&nbsp; [Privacy](#privacy) &nbsp;&nbsp; [License](#license)
+**[Website](https://yenigma.vercel.app)** &nbsp;&nbsp; [Download](#download) &nbsp;&nbsp; [Features](#features) &nbsp;&nbsp; [Lyrics Stage](#the-lyrics-stage) &nbsp;&nbsp; [Shortcuts](#shortcuts) &nbsp;&nbsp; [Privacy](#privacy) &nbsp;&nbsp; [License](#license)
 
 </div>
 
@@ -28,6 +29,16 @@
 
 Click it and it opens into a menu: chat, focus, clipboard, notifications. Play music and it becomes a little player with synced lyrics beside it, or a full-screen stage for the lyrics alone.
 
+You can try it before installing anything: the website has a live island you drive from a little terminal, with music, a notification, a focus timer, the clipboard and Ask.
+
+<div align="center">
+<a href="https://yenigma.vercel.app"><img src=".github/assets/website.webp" alt="The yenigma website: the island with red LED eyes at the top, and the headline The island that watches back" width="100%"></a>
+<br>
+<sub><a href="https://yenigma.vercel.app">yenigma.vercel.app</a></sub>
+</div>
+
+<br>
+
 <div align="center">
 <img src=".github/assets/demo.gif" alt="yenigma in action: music with synced lyrics, the Lyrics Stage, Ask, the focus timer, the clipboard, a notification and the three themes" width="100%">
 <br>
@@ -38,8 +49,12 @@ Click it and it opens into a menu: chat, focus, clipboard, notifications. Play m
 
 ## Download
 
-1. Get the latest `yenigma_x.y.z_x64-setup.exe` from **[Releases](https://github.com/DayenM/yenigma/releases)**.
-2. Run it. It installs for your user only, with no admin rights needed.
+<div align="center">
+<a href="https://yenigma.vercel.app/#get"><img src="https://img.shields.io/badge/Download%20for%20Windows-yenigma.vercel.app-7a1322?style=for-the-badge&labelColor=0b0b0c" alt="Download for Windows at yenigma.vercel.app"></a>
+</div>
+
+1. Open **[yenigma.vercel.app](https://yenigma.vercel.app/#get)** and press **Download for Windows**. (Every version is also on **[Releases](https://github.com/DayenM/yenigma/releases)**.)
+2. Run the installer. It installs for your user only, with no admin rights needed.
 3. That's it. yenigma updates itself: when a new version is out, the island tells you, shows what's new, and installs it with one click. Every update is signed and verified before it installs.
 
 > [!NOTE]
@@ -49,6 +64,14 @@ Click it and it opens into a menu: chat, focus, clipboard, notifications. Play m
 
 ## Features
 
+<div align="center">
+<a href="https://yenigma.vercel.app/#try"><img src=".github/assets/playground.webp" alt="The playground on the website: the island playing a song with synced lyrics, driven from a terminal" width="100%"></a>
+<br>
+<sub>Play with every feature in the browser: <a href="https://yenigma.vercel.app/#try">yenigma.vercel.app/#try</a></sub>
+</div>
+
+<br>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -56,7 +79,7 @@ Click it and it opens into a menu: chat, focus, clipboard, notifications. Play m
 <img src=".github/assets/features/styles.webp" alt="Island styles: capsule, twins, ripple, bolt, LED, drip and ghost" width="100%">
 
 **The eyes**<br>
-A pair of eyes inside the notch. They track your cursor, blink, glance around and sleep when you go idle. Pick the island's look: capsule, twins, ripple, bolt, LED, drip or ghost.
+A pair of eyes inside the notch. They track your cursor, blink, glance around and sleep when you go idle. Pick the island's look: capsule, twins, ripple, bolt, LED, drip or ghost. The LED style has red dot-matrix eyes that give the room a slow, unimpressed once-over from under heavy lids.
 
 </td>
 <td width="50%" valign="top">
@@ -197,5 +220,5 @@ yenigma is free to download and use, but it is not open source. See [LICENSE](LI
 <div align="center">
 <img src=".github/assets/mark.svg" alt="yenigma mark" width="72">
 <br>
-<sub>Built by <a href="https://github.com/DayenM">DayenM</a></sub>
+<sub><a href="https://yenigma.vercel.app">yenigma.vercel.app</a> · Built by <a href="https://github.com/DayenM">DayenM</a></sub>
 </div>
