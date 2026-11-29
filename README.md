@@ -218,7 +218,7 @@ yenigma is free to download and use, but it is not open source. See [LICENSE](LI
 <br>
 
 <div align="center">
-<img src=".github/assets/mark.svg" alt="yenigma mark" width="72">
+<img src=".github/assets/mark.png" alt="yenigma mark" width="72">
 <br>
 <sub><a href="https://yenigma.vercel.app">yenigma.vercel.app</a> · Built by <a href="https://github.com/DayenM">DayenM</a></sub>
 </div>
