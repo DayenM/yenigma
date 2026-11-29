@@ -156,7 +156,7 @@ A focus mode for the song you love right now.
 - **Your screen, softly blurred.** No wallpaper, no album art: only the lyrics over the screen you were on, faded in smoothly.
 - **A 3D drum.** The sung line faces you; past lines roll up and away, the next ones rise from below. Scroll or drag to browse the lyrics and click a line to jump the song there.
 - **The chorus lands.** The hook and the title line turn bold while the room dims for a moment. A held note slowly swells and trembles until it ends.
-- **Shake Lyrics.** The lyrics shake to the beat of whatever is playing, harder for loud and fast songs, with a ghost trail like a camera shake. Set the power from 0 to 100, or hold **Space** to shake it hard yourself.
+- **Shake Lyrics.** The lyrics shake to the beat of whatever is playing, harder for loud and fast songs, with a ghost trail like a camera shake. Off by default; turn it on and set the power from 0 to 100, or hold **S** to shake it hard yourself.
 - **Themes.** Clear blur, dark cinema, yenigma colours, aurora, or any colour you pick, from a cord hanging next to the Close button.
 
 <br>
@@ -170,7 +170,7 @@ A focus mode for the song you love right now.
 | `Ctrl` `Alt` `F` | Focus timer |
 | `Ctrl` `Alt` `V` | Clipboard |
 | `Ctrl` `Alt` `H` | Tuck the island away, or bring it back |
-| On the stage | `Esc` close · `Space` tap to play/pause, hold to shake · `←` `→` change song · `↑` `↓` or scroll to browse |
+| On the stage | `Esc` close · `Space` play/pause · hold `S` to shake · `←` `→` change song · `↑` `↓` or scroll to browse |
 
 <br>
 
