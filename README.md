@@ -40,7 +40,7 @@ You can try it before installing anything: the website has a live island you dri
 <br>
 
 <div align="center">
-<img src=".github/assets/demo.gif" alt="yenigma in action: Spotify plays Helena with synced lyrics, the floating lyrics window, the Lyrics Stage, Ask, settings and themes, the clipboard, notifications, shortcuts and the island styles" width="100%">
+<img src=".github/assets/demo.gif" alt="yenigma in action: Spotify plays Helena with synced lyrics, the floating lyrics window, the Lyrics Stage with its shake, Ask drawing a dragon in Paint, settings and themes, the clipboard, notifications, shortcuts and the island styles" width="100%">
 <br>
 <sub>Watch it in full quality: <a href=".github/assets/demo.mp4">demo.mp4</a> · and every island style: <a href=".github/assets/styles.mp4">styles.mp4</a></sub>
 </div>
