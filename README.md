@@ -182,6 +182,7 @@ A focus mode for the song you love right now.
 | **Your AI key** | Kept in Windows Credential Manager, never in a settings file. It only travels over `https://`, or to your own computer. |
 | **Your voice** | Transcribed on your PC with Whisper. The audio never leaves it. |
 | **Lyrics** | Fetched from [LRCLIB](https://lrclib.net) by song title and artist, and cached on your PC. |
+| **Translations** | The text you translate goes to [MyMemory](https://mymemory.translated.net), a free service, and only when you press Enter, paste or pick a language. |
 | **No telemetry** | yenigma sends nothing about you anywhere. The only regular request is the update check. |
 
 <br>
